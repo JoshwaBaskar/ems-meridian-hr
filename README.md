@@ -2,6 +2,11 @@
 
 A full-stack, role-based Employee Management System (EMS) covering employee lifecycle management, departments & designations, attendance tracking, leave approvals & balances, payroll calculation & PDF salary slips, analytics reporting, and security audit logging.
 
+## Live App
+
+- **Live Application:** https://ais-pre-z7q63yukgefmqsct6ztroi-966968029349.asia-east1.run.app
+- **Live API Docs:** https://ais-pre-z7q63yukgefmqsct6ztroi-966968029349.asia-east1.run.app/api/docs
+
 ## Architecture Overview
 
 - **Frontend (`/src`)**: React 19, TypeScript, Tailwind CSS v4, React Router, Axios, Recharts, Lucide Icons, jsPDF (`jspdf-autotable`).
