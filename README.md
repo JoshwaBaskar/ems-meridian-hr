@@ -4,8 +4,7 @@ A full-stack, role-based Employee Management System (EMS) covering employee life
 
 ## Live App
 
-- **Live Application:** https://ais-pre-z7q63yukgefmqsct6ztroi-966968029349.asia-east1.run.app
-- **Live API Docs:** https://ais-pre-z7q63yukgefmqsct6ztroi-966968029349.asia-east1.run.app/api/docs
+- **Live Application:** https://meridian-peopleflow.ai.studio
 
 ## Architecture Overview
 
