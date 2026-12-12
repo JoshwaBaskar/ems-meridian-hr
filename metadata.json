@@ -1,0 +1,6 @@
+{
+  "name": "Meridian HR — Employee Management System",
+  "description": "Enterprise Employee Management System with role-based access control, attendance tracking, leave management, payroll processing, analytics, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
