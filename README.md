@@ -1,69 +1,46 @@
-# Meridian HR — Enterprise Employee Management System
+# 🚀 Meridian HR – Employee Management System
 
-A full-stack, role-based Employee Management System (EMS) covering employee lifecycle management, departments & designations, attendance tracking, leave approvals & balances, payroll calculation & PDF salary slips, analytics reporting, and security audit logging.
+\<p align="center">   \<strong>A Modern Full-Stack Workforce Management Platform\</strong> \</p>
 
-## Live App
+\<p align="center">   \<a href="YOUR_LIVE_DEPLOYMENT_URL">     \<img src="[https://img.shields.io/badge/🌐\_Live_Demo-Visit_Application-4F46E5?style=for-the-badge](https://img.shields.io/badge/🌐_Live_Demo-Visit_Application-4F46E5?style=for-the-badge)" />   \</a>   \<a href="YOUR_GITHUB_REPOSITORY_URL">     \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
 
-- **Live Application:** https://meridian-peopleflow.ai.studio
+## 🌐 Live Application
 
-## Architecture Overview
+**Experience Meridian HR:** [Visit Live Application](YOUR_LIVE_DEPLOYMENT_URL)
 
-- **Frontend (`/src`)**: React 19, TypeScript, Tailwind CSS v4, React Router, Axios, Recharts, Lucide Icons, jsPDF (`jspdf-autotable`).
-- **Live Preview Full-Stack Runtime (`/server.ts`, `/server/*`)**: Express REST API on port `3000` with SQLite (`better-sqlite3`), BCrypt password hashing, JWT Bearer authentication, role-based access control (`ADMIN`, `HR`, `EMPLOYEE`), multipart avatar uploads, and OpenAPI 3.0 documentation at `/api/docs`.
-- **Java 21 / Spring Boot 3 + MySQL Production Backend (`/backend`)**: Complete Spring Boot 3, Spring Security 6, Spring Data JPA, Flyway MySQL 8 migrations (`V1__init_schema.sql`), JJWT, Springdoc OpenAPI, and JUnit 5 + Mockito tests organized into `config`, `controller`, `service`, `repository`, `entity`, `dto`, `security`, `exception`, and `mapper`.
-- **Containerized Deployment (`/docker`, `docker-compose.yml`)**: Multi-stage Dockerfiles for the Java 21 backend and Nginx-served React frontend with a MySQL 8.4 service.
+Explore a modern employee management platform featuring:
 
-## Database Schema (9 Normalized Tables)
+- Secure authentication and role-based access.
+- Employee and department management.
+- Attendance tracking.
+- Leave management and approvals.
+- Payroll management.
+- Interactive dashboard and analytics.
 
-1. `users` — Authentication credentials (BCrypt), role (`ADMIN`, `HR`, `EMPLOYEE`), active flag, and optional link to `employees`.
-2. `departments` — Department codes, names, budgets, and assigned manager.
-3. `designations` — Job titles, levels, salary bands, and department foreign keys.
-4. `employees` — Core workforce directory, employee codes, compensation, status, and reporting managers.
-5. `attendance` — Daily check-in/out timestamps, working hours, and status (`PRESENT`, `LATE`, `ABSENT`, `HALF_DAY`, `ON_LEAVE`).
-6. `leaves` — Leave requests (`CASUAL`, `SICK`, `EARNED`, `UNPAID`) with overlap prevention and reviewer audit trail.
-7. `leave_balances` — Per-employee annual quotas and used days.
-8. `payroll` — Monthly basic salary, allowances, bonus, deductions, tax withholding, computed net pay, and disbursement status.
-9. `audit_logs` — Immutable security & action trail across all modules.
+> Note: Some features may require authentication. Use authorized demo credentials if provided.
 
-## Quick Start (Local Development)
+## 🛠️ Technology Stack
 
-1. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-2. **Configure environment** (optional—copy `.env.example` to `.env` if you want to set `ADMIN_INITIAL_PASSWORD` or `JWT_SECRET` ahead of time):
-   ```bash
-   cp .env.example .env
-   ```
-3. **Run the full-stack server** (port `3000`):
-   ```bash
-   npm run dev
-   ```
-4. **Initialize workspace**:
-   - Open `http://localhost:3000`.
-   - On first launch (when `ADMIN_INITIAL_PASSWORD` is not set), complete the **Initialize System Administrator** card to set your password and optionally provision `hr@meridianhr.io` and `employee@meridianhr.io` for role testing.
-5. **Explore API Docs**:
-   - Visit `http://localhost:3000/api/docs` or `http://localhost:3000/api/openapi.json`.
+React.js | TypeScript | Tailwind CSS | Java 21 | Spring Boot | MySQL | Spring Security | JWT | Docker | Nginx
 
-## Docker Compose Deployment (MySQL 8 + Spring Boot 3 + Nginx)
+## 📌 Project Overview
 
-1. Create a `.env` file based on `.env.example` with `MYSQL_PASSWORD`, `MYSQL_ROOT_PASSWORD`, `JWT_SECRET`, and `ADMIN_INITIAL_PASSWORD`.
-2. Start all services:
-   ```bash
-   docker compose up --build -d
-   ```
-3. Access the Nginx-served application at `http://localhost` (API proxied to `backend:8080`).
+Meridian HR is a full-stack Employee Management System designed to simplify HR operations through centralized workforce management, secure access control, and interactive analytics.
 
-## Automated Tests
+## ✨ Core Modules
 
-Run the backend API, RBAC, CRUD, and frontend component validation test suite:
+- Employee Management
+- Department Management
+- Attendance Management
+- Leave Management
+- Payroll Management
+- Dashboard & Analytics
+- Authentication & Authorization
 
-```bash
-npm test
-```
+## 👨‍💻 Developer
 
-Run the Java backend JUnit + Mockito test suite (with Maven & JDK 21 installed):
+Developed as a full-stack software engineering project to demonstrate practical skills in frontend development, backend engineering, database management, API integration, and application security.
 
-```bash
-cd backend && mvn test
-```
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
